@@ -33,13 +33,16 @@ start /wait explorer.exe "D:\01_Windows\02_Programs\!Main\!Main\01_Games"
 pause
 echo
 echo ---Music---
-start /wait explorer "D:\01_Windows\02_Programs\!Main\02_VST"
+start /wait explorer.exe "D:\01_Windows\02_Programs\!Main\02_VST"
 pause
 echo
 echo
 echo---------------------------------------------------------------------------------
 echo----------------------------CHECK STARTUP APPS-----------------------------------
 echo---------------------------------------------------------------------------------
+echo
+start /wait "" "C:\BATCH\autoruns.bat"
+pause
 echo
 
 :IsAdmin
