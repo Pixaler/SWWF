@@ -22,13 +22,17 @@ Start-Sleep -Seconds 2
 Write-Host .
 Write-Host .
 Write-Host ---------------------------------------------------------------------------------
-Write-Host -------------------------------CREATE FOLDERS------------------------------------
+Write-Host -------------------------------CREATE AND PIN FOLDERS----------------------------
 Write-Host ---------------------------------------------------------------------------------
 New-Item -Path "C:\" -Name "TEMP" -ItemType "directory" 
 New-Item -Path "C:\" -Name "!DOWNLOADS" -ItemType "directory" 
 New-Item -Path "C:\" -Name "!APPS" -ItemType "directory" 
 New-Item -Path "C:\" -Name "!GAMES" -ItemType "directory" 
 New-Item -Path "C:\" -Name "!MYCOR" -ItemType "directory" 
+$s = New-Object -ComObject Shell.Application; $s.Namespace('C:\BATCH').Self.InvokeVerb('pintohome')
+$s = New-Object -ComObject Shell.Application; $s.Namespace('C:\!APPS').Self.InvokeVerb('pintohome')
+$s = New-Object -ComObject Shell.Application; $s.Namespace('C:\!GAMES').Self.InvokeVerb('pintohome')
+$s = New-Object -ComObject Shell.Application; $s.Namespace('C:\PortableApps').Self.InvokeVerb('pintohome')
 Write-Host .
 Write-Host .
 Start-Sleep -Seconds 2
