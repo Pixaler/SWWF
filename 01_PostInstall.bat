@@ -33,6 +33,7 @@ echo ---------------------------------------------------------------------------
 echo ----------------------------INSTALL DRIVERS--------------------------------------
 echo ---------------------------------------------------------------------------------
 echo:
+reg add "HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /v ExcludeWUDriversInQualityUpdate /t REG_DWORD /d 1 /f
 start /wait explorer.exe "D:\01_Windows\03_Drivers\Devices\PC\"
 pause
 echo:
