@@ -83,14 +83,21 @@ echo      -----Edit Swap-----
 start /wait "" powershell  "C:\Files\EditSwap.ps1"
 timeout 2 >nul
 echo      -----My preferences-----
-set /p input= Type any input: 
 
-if %input%==y ( 
-  start /wait "" powershell "C:\Files\PostInstall.ps1"
-) else (
-  echo Skip...
-)
+:ANSWER
+set /p input= "Type any input(y/n): "
+
+if /I "%input%" NEQ "y" if /I  "%input%" NEQ "n" goto :ANSWER
+if /I "%input%" EQU "y" goto :NEXT
+if /I "%input%" EQU "n" goto :SKIP
+
+:NEXT
+start /wait "" powershell "C:\Files\PostInstall.ps1"
+
+:SKIP
+echo Skip...
 timeout 2 >nul
+
 echo      -----Restart explorer-----
 "C:\Files\Packages\Power.exe" /SW:0 "C:\Files\RPC.cmd"
 timeout 2 >nul
