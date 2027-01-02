@@ -24,5 +24,5 @@ Just put all files from archive to C drive and run as administrator
 
 ## Links
 
-Main setup took from Izzy Laif "Настраиваю Windows 10 часов". Link: https://www.youtube.com/watch?v=ATJbkPDLOVE&t=3s
-Debloat WinClick 2.0: https://github.com/MartyFiles/WinClick
+- Main setup took from Izzy Laif "Настраиваю Windows 10 часов". Link: https://www.youtube.com/watch?v=ATJbkPDLOVE&t=3s
+- Debloat WinClick 2.0: https://github.com/MartyFiles/WinClick
